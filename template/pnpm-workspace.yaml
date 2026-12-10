@@ -3,7 +3,7 @@ allowBuilds:
   lefthook: true
 
 # Electron Builder still depends on vulnerable minimatch 9.x/10.x releases.
-# Keep its two transitive consumers on the patched 11.x line.
+# Keep its two transitive consumers on the patched 11.x line (CVE-2026-141514).
 overrides:
-  '@electron/universal>minimatch': '^11.0.1'
-  'app-builder-lib>minimatch': '^11.0.1'
+  '@electron/universal>minimatch': '^11.0.10'
+  'app-builder-lib>minimatch': '^11.0.10'
